@@ -1,9 +1,23 @@
-# Flightlog (solution)
+# ✈️ FlightLog – Systém pro správu letových záznamů
 
-Hlavní Maven modul `flightlog` obsahuje backend
-- Postavený na Spring Boot, obashuje i webový server
-- Backend staticky servíruje i sestavený frontend (Build je uložený v Gitu, není sestavován ze zdrojáků. Frontend používá knihovnu AureliaJS a v současné době build padá.)
-- Pokytuje REST rozhraní pro frontend
-- Vyžaduje vlastní databázi
-- Integruje se na externí službu `club-database`
-- Databáze se automaticky inicializuje pomoci Liquibase při spuštění aplikace. Změny se uloží do databáze a při dalším spuětění se nasazují jen nové změny. Zároveň není možné editovat již nasazené soubory. Pro profil local se nasadí i testovací data. (Tento přístup je běžný pro mikroslužby. Zde byl zvolen hlavně pro jeho jednoduchost. Jinak je možné mít více modulů a míst samostatnou aplikaci, která databázové změny přes Liquibase nasazuje. Pak je nasazování pod větší kontrolou.)
+Profesionální webová aplikace pro digitální evidenci letů. Projekt je odevzdáván jako kompletní balíček zdrojových kódů v archivu ZIP.
+
+---
+
+## 📂 Obsah balíčku
+* **`src/`** – Kompletní zdrojové kódy (Backend v Javě, Frontend v Aurelia).
+* **`pom.xml`** – Konfigurace závislostí Maven.
+* **`mvnw` / `mvnw.cmd`** – Maven Wrapper (umožňuje sestavení bez instalace Mavenu).
+* **`USER_GUIDE.md`** – Uživatelský návod
+
+---
+
+## 🛠 Požadavky na systém
+| Komponenta | Požadavek |
+| :--- | :--- |
+| **Runtime** | Java JDK 17+ |
+| **Databáze** | PostgreSQL 13+ (nebo MySQL 8.0) |
+| **RAM** | Min. 1 GB |
+| **OS** | Linux (doporučeno), Windows, macOS |
+
+---
