@@ -1,68 +1,68 @@
-# Flight Log - User Guide
+# Flight Log – Uživatelská příručka
 
-## Overview
-Flight Log is a web application for tracking glider and towplane flights. It allows you to record flight takeoffs, monitor flights in progress, and generate flight reports.
+## Přehled
+Flight Log je webová aplikace pro evidenci letů kluzáků a vlečných letounů. Umožňuje zaznamenávat vzlety, sledovat aktuálně probíhající lety a generovat letové reporty.
 
-## Getting Started
-1. Start the application (backend server)
-2. Open the application in your web browser
-3. Use the navigation menu to access different features
+## Začínáme
+1. Spusťte aplikaci (backend server).
+2. Otevřete aplikaci ve webovém prohlížeči.
+3. Pro přístup k jednotlivým funkcím použijte navigační menu.
 
-## Features
+## Funkce
 
-### 1. Current Flights (Lety)
-View all flights currently in the air:
-- See takeoff time, aircraft registration, type, pilot, and task
-- **Land Now**: Record landing with current time
-- **Select Landing Time**: Choose a specific landing time
+### 1. Aktuální lety (Lety)
+Zobrazení všech letů, které jsou momentálně ve vzduchu:
+- Zobrazení času vzletu, imatrikulace letadla, typu, pilota a úlohy.
+- **Přistát nyní**: Zaznamená přistání s aktuálním časem.
+- **Vybrat čas přistání**: Umožňuje zvolit konkrétní čas přistání.
 
-### 2. New Flight (Nový let)
-Record a new flight takeoff. The form consists of the following sections:
+### 2. Nový let
+Záznam nového vzletu. Formulář se skládá z následujících sekcí:
 
-#### Basic Information
-- **Takeoff Time (Čas vzletu)**: Select the date and time of departure using the datetime picker
-- **Task (Úloha)**: Enter the flight purpose or mission (e.g., training, competition, sightseeing)
+#### Základní informace
+- **Čas vzletu**: Vyberte datum a čas odletu pomocí voliče data a času.
+- **Úloha**: Zadejte účel letu nebo misi (např. výcvik, soutěž, vyhlídkový let).
 
-#### Towplane (Vlečná) - Required
-The towplane section is mandatory for all flights:
+#### Vlečná (Povinné)
+Sekce vlečného letounu je povinná pro všechny záznamy:
 
-**Aircraft Selection:**
-- **Type**: Choose between:
-  - **Klubové** (Club): Select from registered club aircraft in the dropdown
-  - **Soukromé** (Private/Guest): Enter guest aircraft details manually
-    - **Immatriculation**: Registration mark (e.g., "OK-ABC")
-    - **Type**: Aircraft model/type (e.g., "Cessna 172")
+**Výběr letadla:**
+- **Typ**: Zvolte mezi:
+  - **Klubové**: Vyberte ze seznamu registrovaných klubových letadel.
+  - **Soukromé** (Host): Ručně zadejte údaje o hostujícím letadle:
+    - **Imatrikulace**: Registrační značka (např. „OK-ABC“).
+    - **Typ**: Model/typ letadla (např. „Cessna 172“).
 
-**Crew:**
+**Posádka:**
 - **Pilot**: 
-  - **Člen klubu** (Club Member): Select from club members dropdown
-  - **Host** (Guest): Enter guest pilot information:
-    - First name (Jméno)
-    - Last name (Příjmení)
-    - Address: Street (Ulice), City (Město), Postal Code (PSČ), Country (Země)
-- **Copilot**: 
-  - Select from club members dropdown, or choose "Bez kopilota" (No copilot)
-- **Note (Poznámka)**: Optional text field for additional flight remarks
+  - **Člen klubu**: Vyberte ze seznamu členů klubu.
+  - **Host**: Zadejte údaje o hostujícím pilotovi:
+    - Jméno
+    - Příjmení
+    - Adresa: Ulice, Město, PSČ, Země.
+- **Kopilot**: 
+  - Vyberte ze seznamu členů klubu nebo zvolte možnost „Bez kopilota“.
+- **Poznámka**: Volitelné textové pole pro doplňující informace k letu.
 
-#### Glider (Kluzák) - Optional
-The glider section is optional (can be left empty for towplane-only flights):
+#### Kluzák (Volitelné)
+Sekce kluzáku je nepovinná (lze ponechat prázdnou u samostatných letů vlečné):
 
-**Aircraft Selection:**
-- **Type**: Choose between:
-  - **Klubové** (Club): Select from registered club gliders
-  - **Soukromé** (Private/Guest): Enter guest glider details
-  - **Žádné** (None): Leave glider section empty
-- Same crew and note options as towplane
+**Výběr letadla:**
+- **Typ**: Zvolte mezi:
+  - **Klubové**: Vyberte z registrovaných klubových kluzáků.
+  - **Soukromé** (Host): Zadejte údaje o hostujícím kluzáku.
+  - **Žádné**: Ponechá sekci kluzáku prázdnou.
+- Možnosti posádky a poznámek jsou stejné jako u vlečné.
 
-Click **Start** to record the takeoff. Both towplane and glider flights will be created and linked together.
+Kliknutím na tlačítko **Start** zaznamenáte vzlet. Dojde k vytvoření a propojení záznamů pro vlečnou i kluzák.
 
 ### 3. Report
-View flight history:
-- See all completed flights with dates, aircraft, crew, and flight duration
-- Flights are grouped by towplane-glider pairs
-- **Download CSV**: Export flight data to CSV file
+Zobrazení historie letů:
+- Přehled všech dokončených letů s daty, letadly, posádkou a dobou letu.
+- Lety jsou seskupeny do dvojic vlečná–kluzák.
+- **Stáhnout CSV**: Export letových dat do souboru formátu CSV.
 
-## Tips
-- Glider flights are linked to their towplane flights
-- You can land flights immediately or specify a custom landing time
-- Flight duration is automatically calculated from takeoff to landing time
+## Tipy
+- Lety kluzáků jsou automaticky propojeny s příslušnými lety vlečných letounů.
+- Lety můžete ukončit okamžitě, nebo specifikovat vlastní čas přistání.
+- Doba letu je automaticky vypočítána jako rozdíl mezi časem vzletu a přistání.
